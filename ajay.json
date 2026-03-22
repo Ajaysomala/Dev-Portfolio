@@ -1,0 +1,339 @@
+{
+  "identity": {
+    "full_name": "Somala Ajay",
+    "short_name": "Ajay",
+    "age": 24,
+    "born": "May 7, 2001",
+    "location": "Hyderabad, Telangana 500081, India",
+    "origin": "Rajahmundry, Andhra Pradesh, India",
+    "role": "Python Developer & AI/ML Engineer",
+    "tagline": "Building intelligent systems that make a real difference.",
+    "available": true,
+    "seeking": "Data Science, AI/ML Engineering, Python Development, Software Developer roles"
+  },
+
+  "contact": {
+    "email": "jaydeveloper010@gmail.com",
+    "phone": "+91 76750 10831",
+    "linkedin": "https://linkedin.com/in/ajaysomala-8a806b213",
+    "github": "https://github.com/Ajaysomala",
+    "portfolio": "https://ajaysomala.github.io"
+  },
+
+  "about": {
+    "summary": "Ajay is a passionate Python Developer and AI/ML Engineer based in Hyderabad with 2+ years of experience building real-world intelligent systems. He completed 31 end-to-end AI/ML projects during his internship at TryLogic Soft Solutions and gained enterprise data operations experience at Tech Mahindra. His journey from Rajahmundry to Hyderabad is defined by relentless self-learning, technical curiosity, and a drive to build things that matter.",
+    "highlights": [
+      "31 real-world AI/ML projects built during internship",
+      "98%+ data accuracy maintained at Tech Mahindra",
+      "Self-taught across Python, ML, DL, NLP, CV, GenAI, Docker, Flask, Django",
+      "Built complete RAG pipeline from scratch independently",
+      "Government certified through DDUGKY and NASSCOM programs",
+      "Hands-on hardware and networking knowledge from ground up"
+    ],
+    "personality": "Strategic thinker, detail-oriented, fast learner, self-driven, creative problem solver",
+    "fun_facts": [
+      "Loves playing chess — credits it for his analytical and strategic thinking",
+      "Self-taught ethical hacking concepts during college",
+      "Travelled to scenic Araku Valley to celebrate his 10th board results",
+      "Learned computer networking by physically connecting and configuring printers",
+      "Built 31 AI/ML projects in under 9 months — a rare achievement"
+    ]
+  },
+
+  "journey": {
+    "early_life": "Born and raised in Rajahmundry, a culturally rich city on the banks of the Godavari river. Developed a strong interest in technology and strategic thinking from a young age, with chess shaping his analytical mindset.",
+    "education_phase": "Scored 8.7 GPA in 10th standard. Completed intermediate at Sri Chaitanya Boys Campus with 70%. Joined B.Tech ECE at Aditya University Surampalem in 2018.",
+    "college_phase": "Graduated B.Tech in Electronics & Communication Engineering in 2022. Developed programming skills and delivered a capstone project on Rice Granule Quality Analysis using MATLAB. Gained hardware and networking expertise post-graduation.",
+    "internship_phase": "In September 2023, joined a DDUGKY government-supported internship at TryLogic Soft Solutions, Vijayawada. Over 9 intensive months, mastered Python, ML, DL, NLP, GenAI, Docker, Flask, Django, TensorFlow, and more — delivering 31 real-world AI/ML projects.",
+    "professional_phase": "Joined Tech Mahindra in September 2024 at Hyderabad on the UPS project. Handled enterprise data operations achieving 98%+ accuracy consistently. Built strong expertise in data management, validation, and quality assurance.",
+    "current": "As of 2026, actively seeking opportunities in AI/ML Engineering, Data Science, and Python Development. Currently building an AI-powered interactive portfolio that itself demonstrates RAG and conversational AI capabilities."
+  },
+
+  "education": [
+    {
+      "degree": "B.Tech — Electronics & Communication Engineering",
+      "institution": "Aditya University (Aditya Engineering College), Surampalem",
+      "year": "2018 – 2022",
+      "capstone": "Quality Analysis of Rice Granules using MATLAB Image Processing"
+    },
+    {
+      "level": "Intermediate",
+      "institution": "Sri Chaitanya Boys Campus",
+      "score": "70%"
+    },
+    {
+      "level": "10th Standard",
+      "score": "8.7 GPA"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Associate Customer Support — Data Operations Analyst",
+      "company": "Tech Mahindra Ltd",
+      "location": "Bahadurpally, Hyderabad, Telangana",
+      "duration": "September 2024 – December 2025",
+      "project": "UPS Logistics Project",
+      "tools": ["RSA Login", "WFMS", "CKE — Centralized Key Entry", "UPS Enterprise Systems"],
+      "achievements": [
+        "Maintained 98%+ data accuracy across all operations",
+        "Managed sensitive shipment and customs data with zero critical errors",
+        "Processed high-volume data meeting daily SLAs consistently",
+        "Performed document auditing, data correction, invoice processing, quality checking",
+        "Collaborated with cross-functional teams to resolve data discrepancies"
+      ]
+    },
+    {
+      "role": "Python AI/ML & Data Science Intern",
+      "company": "TryLogic Soft Solutions AP Pvt Ltd",
+      "location": "Vijayawada, Andhra Pradesh",
+      "duration": "October 2023 – June 2024",
+      "supported_by": "Government DDUGKY Program",
+      "technologies": ["Python", "SQL", "Machine Learning", "Deep Learning", "Generative AI", "TensorFlow", "Keras", "Scikit-learn", "Flask", "Django", "Docker", "GitHub", "Hugging Face", "NLP", "NLTK", "OpenCV", "MediaPipe", "Pandas", "NumPy", "Matplotlib"],
+      "achievements": [
+        "Designed and delivered 31 complete end-to-end AI/ML projects in 9 months",
+        "Built web scraping tools using Python, BeautifulSoup, and Requests",
+        "Developed complete RAG pipeline with vector embeddings and similarity search",
+        "Implemented API integrations and deployed Flask and Django web applications",
+        "Applied OOP principles for modular, maintainable code across all projects"
+      ]
+    }
+  ],
+
+  "skills": {
+    "languages": ["Python", "SQL", "Bash"],
+    "backend": ["Flask", "Django", "REST APIs", "API Integration"],
+    "ml_dl": ["TensorFlow", "Keras", "Scikit-learn", "CNN", "LSTM", "Transfer Learning"],
+    "nlp_ai": ["NLTK", "Sentence Transformers", "Hugging Face", "Generative AI", "RAG", "Vector Embeddings", "Prompt Engineering", "NLP Summarization"],
+    "computer_vision": ["OpenCV", "MediaPipe", "Image Processing"],
+    "data": ["Pandas", "NumPy", "Matplotlib", "Seaborn", "ETL", "Data Cleaning", "Data Validation", "Web Scraping"],
+    "databases": ["MySQL", "SQL Queries"],
+    "devtools": ["Git", "GitHub", "Docker", "VS Code", "Cursor AI"],
+    "concepts": ["OOP", "Machine Learning", "Deep Learning", "Computer Vision", "Generative AI", "Similarity Search", "Data Pipelines"],
+    "soft": ["Fast Learner", "Self-Driven", "Detail-Oriented", "Strategic Thinker", "Problem Solver", "Technical Communicator"]
+  },
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Brain Tumor Detection",
+      "emoji": "🧠",
+      "stack": "Python · TensorFlow · OpenCV · CNN",
+      "description": "CNN-based deep learning model detecting and classifying brain tumors from MRI scans with 90%+ accuracy. Uses image preprocessing pipelines and convolutional neural networks to support medical diagnosis.",
+      "impact": "90%+ accuracy on MRI classification",
+      "domain": "Medical AI, Computer Vision"
+    },
+    {
+      "id": 2,
+      "title": "Image Caption Generator",
+      "emoji": "🖼️",
+      "stack": "Python · CNN · LSTM · MS COCO Dataset",
+      "description": "End-to-end multimodal AI combining CNN for visual feature extraction and LSTM for natural language generation. Trained on MS COCO dataset to generate descriptive captions for any image automatically.",
+      "impact": "Full vision + language AI pipeline",
+      "domain": "Deep Learning, NLP, Computer Vision"
+    },
+    {
+      "id": 3,
+      "title": "Stock Price Prediction",
+      "emoji": "📈",
+      "stack": "Python · TensorFlow · LSTM · NumPy",
+      "description": "LSTM-based time series forecasting model learning temporal market patterns from historical data to predict future stock prices with high accuracy.",
+      "impact": "Accurate financial time series forecasting",
+      "domain": "Deep Learning, Finance"
+    },
+    {
+      "id": 4,
+      "title": "AI Chatbot",
+      "emoji": "🤖",
+      "stack": "Python · NLTK · Flask · NLP",
+      "description": "Full-stack conversational AI chatbot with intent recognition and context-aware responses, deployed as a clean Flask web application.",
+      "impact": "Production-ready conversational AI",
+      "domain": "NLP, Web Development"
+    },
+    {
+      "id": 5,
+      "title": "Amazon Recommendation System",
+      "emoji": "🛒",
+      "stack": "Python · Pandas · Scikit-learn",
+      "description": "Collaborative filtering engine analyzing user behavior and purchase patterns to recommend highly relevant products, similar to Amazon's own system.",
+      "impact": "Real e-commerce recommendation logic",
+      "domain": "Machine Learning, E-commerce"
+    },
+    {
+      "id": 6,
+      "title": "Face Mask Detection",
+      "emoji": "😷",
+      "stack": "Python · OpenCV · Keras · Deep Learning",
+      "description": "Real-time face mask detection system using deep learning and OpenCV, classifying mask compliance on live video streams instantly.",
+      "impact": "Real-time detection on live feed",
+      "domain": "Computer Vision, Real-time AI"
+    },
+    {
+      "id": 7,
+      "title": "Virtual Mouse",
+      "emoji": "🖱️",
+      "stack": "Python · MediaPipe · OpenCV",
+      "description": "Gesture-controlled virtual mouse replacing physical input using hand movements from webcam. Maps finger positions to cursor movements and clicks via MediaPipe hand tracking.",
+      "impact": "Touchless computer interaction",
+      "domain": "Computer Vision, HCI"
+    },
+    {
+      "id": 8,
+      "title": "ATS Resume Screener",
+      "emoji": "📄",
+      "stack": "Python · NLP · Flask",
+      "description": "Automated resume parser evaluating keyword match, format compliance, and content relevance against job descriptions — automating the initial HR screening process.",
+      "impact": "Automates hours of manual HR work",
+      "domain": "NLP, HR Tech"
+    },
+    {
+      "id": 9,
+      "title": "Food Nutrition Adviser",
+      "emoji": "🥗",
+      "stack": "Python · Generative AI · Flask",
+      "description": "LLM-powered nutrition guidance system analyzing food inputs and providing detailed nutritional information and health recommendations as a personal nutrition assistant.",
+      "impact": "Practical GenAI health application",
+      "domain": "Generative AI, Health Tech"
+    },
+    {
+      "id": 10,
+      "title": "Consumer Sentiment Analysis",
+      "emoji": "📊",
+      "stack": "Python · NLTK · Scikit-learn",
+      "description": "NLP-based sentiment classifier for product reviews, accurately categorizing customer feedback as positive, negative, or neutral for business intelligence.",
+      "impact": "Automated customer feedback intelligence",
+      "domain": "NLP, Business Intelligence"
+    },
+    {
+      "id": 11,
+      "title": "AI Search Engine — RAG Pipeline",
+      "emoji": "🔍",
+      "stack": "Python · Sentence Transformers · Vector Embeddings · Similarity Search",
+      "description": "Complete Retrieval Augmented Generation pipeline built from scratch: Documents → Text Processing → Sentence Transformer Embeddings → Vector Storage → Cosine Similarity Search → Ranked Results. Same architecture powering modern AI assistants.",
+      "impact": "Production-level RAG architecture built independently",
+      "domain": "AI, NLP, Information Retrieval"
+    },
+    {
+      "id": 12,
+      "title": "Rice Granule Quality Analysis",
+      "emoji": "🌾",
+      "stack": "MATLAB · Image Processing",
+      "description": "B.Tech capstone project — image processing solution in MATLAB classifying rice granule quality through size uniformity, color consistency, and defect detection with accuracy-based grading.",
+      "impact": "Academic capstone — agriculture tech",
+      "domain": "Image Processing, Agriculture"
+    }
+  ],
+
+  "certifications": [
+    {
+      "name": "AI Data Scientist",
+      "issuer": "NASSCOM",
+      "emoji": "🤖",
+      "note": "National level certification from India's premier IT industry body"
+    },
+    {
+      "name": "Generative AI Introduction",
+      "issuer": "Microsoft Learning",
+      "emoji": "✨",
+      "note": "Microsoft certified GenAI fundamentals"
+    },
+    {
+      "name": "Programming for Everybody — Python",
+      "issuer": "HackerRank",
+      "emoji": "🐍",
+      "note": "Verified Python programming proficiency"
+    },
+    {
+      "name": "Agile Methodology Virtual Experience",
+      "issuer": "Forage",
+      "emoji": "⚡",
+      "note": "Practical Agile project management"
+    },
+    {
+      "name": "Python Basic",
+      "issuer": "Udemy",
+      "emoji": "📘",
+      "note": "Foundational Python certification"
+    }
+  ],
+
+  "chat_responses": {
+    "greetings": {
+      "triggers": ["hi", "hello", "hey", "sup", "what's up", "howdy", "hiya", "yo"],
+      "responses": [
+        "Hey there! 👋 I'm Ajay's AI assistant. Ask me about his projects, skills, experience — or anything really!",
+        "Hello! 😊 Great to see you here! I can tell you all about Ajay — his work, projects, skills, or how to get in touch!",
+        "Hey! 👋 Welcome to Ajay's portfolio. What would you like to know about him?"
+      ]
+    },
+    "how_are_you": {
+      "triggers": ["how are you", "how r u", "how's it going", "you good", "all good"],
+      "responses": [
+        "Doing great and ready to talk about Ajay! 😄 What would you like to know?",
+        "All good here! More importantly — Ajay is available for new opportunities! Want to know more? 😊"
+      ]
+    },
+    "good_morning": {
+      "triggers": ["good morning", "gm", "morning"],
+      "responses": [
+        "Good morning! ☀️ Hope your day is going well! Looking for a talented AI/ML engineer? You're in the right place!",
+        "Morning! ☀️ Ajay is up and ready for new opportunities. What can I tell you about him?"
+      ]
+    },
+    "good_night": {
+      "triggers": ["good night", "gn", "night", "goodnight"],
+      "responses": [
+        "Good night! 🌙 Don't forget to check out Ajay's projects before you sleep — they're worth it! 😄",
+        "Good night! 🌙 Sweet dreams — and maybe dream of hiring a great AI engineer? 😄"
+      ]
+    },
+    "thanks": {
+      "triggers": ["thanks", "thank you", "ty", "thx", "appreciated"],
+      "responses": [
+        "You're welcome! 😊 Feel free to ask anything else about Ajay!",
+        "Anytime! 👍 If you'd like to connect with Ajay directly, just click Contact below!"
+      ]
+    },
+    "bye": {
+      "triggers": ["bye", "goodbye", "see you", "cya", "later", "take care"],
+      "responses": [
+        "Goodbye! 👋 Don't hesitate to reach out to Ajay at jaydeveloper010@gmail.com!",
+        "See you! 👋 Ajay is always open for opportunities and collaborations. Come back anytime!"
+      ]
+    },
+    "age": {
+      "triggers": ["how old", "age", "born", "birth"],
+      "responses": [
+        "Ajay is 24 years old, born on May 7, 2001! Young, hungry, and building cool AI stuff. 🔥"
+      ]
+    },
+    "inappropriate": {
+      "triggers": ["sex", "nude", "porn", "adult", "nsfw", "hot", "dating", "love", "kiss", "romantic"],
+      "response": "Hey, let's keep it professional! 😄 This is Ajay's portfolio — I'm here to talk about his skills, projects, and experience. What would you like to know about his work?"
+    },
+    "cringe": {
+      "triggers": ["lol", "lmao", "bruh", "bro", "dude", "omg", "wtf", "wth", "cringe", "sus", "rizz", "ngl", "imo", "tbh"],
+      "response": "Lol okay okay 😄 But fr though — Ajay's got some serious skills. 31 AI projects, Tech Mahindra experience, RAG pipelines from scratch. Pretty based ngl 🔥 What you wanna know?"
+    },
+    "abuse": {
+      "triggers": ["idiot", "stupid", "dumb", "useless", "hate", "worst", "loser", "pathetic", "trash", "garbage"],
+      "response": "Let's keep it respectful! 😊 I'm just here to help you learn about Ajay's work. If you have genuine questions about his skills or projects, I'm happy to help!"
+    },
+    "who_made_you": {
+      "triggers": ["who made you", "who built you", "who created you", "how were you made"],
+      "response": "I was built by Ajay himself! 🧠 I'm an AI assistant powered by his personal dataset and API integration — basically a live demo of his AI skills. Pretty meta, right? 😄"
+      }
+  },
+
+  "unique_value": {
+    "why_hire": "Ajay brings a rare combination of technical depth and real-world delivery. He has built 31 AI/ML projects spanning every major domain, maintained 98%+ accuracy in enterprise operations at Tech Mahindra, and independently built a complete RAG pipeline from scratch. He is self-taught, fast-learning, and genuinely hungry to build things that make a difference.",
+    "differentiators": [
+      "31 complete AI/ML projects across NLP, CV, DL, GenAI",
+      "Built complete RAG pipeline independently from scratch",
+      "Real enterprise experience with 98%+ accuracy record",
+      "Hands-on hardware and networking knowledge",
+      "Government certified — DDUGKY and NASSCOM",
+      "Self-taught across the entire modern AI stack"
+    ]
+  }
+}

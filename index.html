@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="description" content="Somala Ajay — Python Developer & AI/ML Engineer. 31 AI/ML projects, Tech Mahindra experience. Available for opportunities."/>
+  <meta property="og:title" content="Somala Ajay — AI/ML Engineer"/>
+  <meta property="og:description" content="Python Developer & AI/ML Engineer with 31 real-world projects."/>
+  <title>Somala Ajay — AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+
+  <style>
+    .cursor {
+      position: fixed; width: 10px; height: 10px;
+      background: #0d0d0c; border-radius: 50%;
+      pointer-events: none; z-index: 9999;
+      transform: translate(-50%,-50%);
+      transition: width 0.18s, height 0.18s, background 0.18s;
+      mix-blend-mode: multiply;
+    }
+    .cursor-ring {
+      position: fixed; width: 36px; height: 36px;
+      border: 1.5px solid rgba(0,0,0,0.18); border-radius: 50%;
+      pointer-events: none; z-index: 9998;
+      transform: translate(-50%,-50%);
+      transition: width 0.2s, height 0.2s;
+    }
+    @media (pointer: coarse) { .cursor, .cursor-ring { display: none; } }
+
+    .blob-container {
+      position: fixed; inset: 0;
+      pointer-events: none; z-index: 0; overflow: hidden;
+    }
+    .blob {
+      position: absolute; border-radius: 50%;
+      filter: blur(80px); opacity: 0.5;
+      will-change: transform;
+      transition: transform 1.4s cubic-bezier(0.23,1,0.32,1);
+    }
+    .blob-1 { width: clamp(300px,50vw,600px); height: clamp(300px,50vw,600px); background: #a8edea; top: -15%; left: -10%; }
+    .blob-2 { width: clamp(250px,40vw,500px); height: clamp(250px,40vw,500px); background: #fed6e3; top: 15%; right: -8%; }
+    .blob-3 { width: clamp(200px,35vw,420px); height: clamp(200px,35vw,420px); background: #d4fc79; bottom: 20%; left: 5%; }
+    .blob-4 { width: clamp(180px,30vw,380px); height: clamp(180px,30vw,380px); background: #ffecd2; bottom: -10%; right: 15%; }
+    .blob-5 { width: clamp(160px,28vw,340px); height: clamp(160px,28vw,340px); background: #c2e9fb; top: 45%; left: 35%; }
+  </style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="blob-container" aria-hidden="true">
+  <div class="blob blob-1" id="b1"></div>
+  <div class="blob blob-2" id="b2"></div>
+  <div class="blob blob-3" id="b3"></div>
+  <div class="blob blob-4" id="b4"></div>
+  <div class="blob blob-5" id="b5"></div>
+</div>
+
+<nav class="topbar">
+  <span class="topbar-logo">Somala Ajay</span>
+  <div class="topbar-status">
+    <div class="status-dot"></div>
+    <span>Available for opportunities</span>
+  </div>
+</nav>
+
+<main class="page">
+  <div class="hero">
+
+    <p class="hero-greeting">Hey there 👋 — I'm</p>
+
+    <div class="avatar-wrap" aria-hidden="true">
+      <div class="avatar-ring"></div>
+      <div class="avatar-ring-2"></div>
+      <div class="avatar-brain">
+        <div class="nodes" id="nodesContainer"></div>
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 8C26 8 21 11 19 16C16 16 12 18 12 23C10 24 8 27 9 31C8 34 9 37 12 39C12 44 16 47 20 47C22 52 27 55 32 55C37 55 42 52 44 47C48 47 52 44 52 39C55 37 56 34 55 31C56 27 54 24 52 23C52 18 48 16 45 16C43 11 38 8 32 8Z" stroke="rgba(255,255,255,0.85)" stroke-width="1.5" fill="none"/>
+          <circle cx="32" cy="28" r="2.5" fill="#a8edea"/>
+          <circle cx="22" cy="33" r="2" fill="#fed6e3"/>
+          <circle cx="42" cy="33" r="2" fill="#d4fc79"/>
+          <circle cx="27" cy="42" r="1.8" fill="#ffecd2"/>
+          <circle cx="37" cy="42" r="1.8" fill="#c2e9fb"/>
+          <circle cx="32" cy="20" r="1.5" fill="rgba(255,255,255,0.7)"/>
+          <circle cx="19" cy="27" r="1.5" fill="rgba(255,255,255,0.7)"/>
+          <circle cx="45" cy="27" r="1.5" fill="rgba(255,255,255,0.7)"/>
+          <line x1="32" y1="28" x2="22" y2="33" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <line x1="32" y1="28" x2="42" y2="33" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <line x1="32" y1="28" x2="32" y2="20" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <line x1="22" y1="33" x2="27" y2="42" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="42" y1="33" x2="37" y2="42" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="22" y1="33" x2="19" y2="27" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="42" y1="33" x2="45" y2="27" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="27" y1="42" x2="37" y2="42" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+
+    <h1 class="hero-name">Somala Ajay</h1>
+    <div class="hero-role">
+      <span>Python Developer</span>
+      <span>AI / ML Engineer</span>
+      <span>Data Scientist</span>
+    </div>
+
+    <div class="chat-box">
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite">
+        <div class="msg ai">
+          <div class="msg-avatar">SA</div>
+          <div class="msg-bubble">Hey! 👋 I'm Ajay's AI assistant. Ask me about his projects, skills, experience — or anything you'd like to know about him!</div>
+        </div>
+      </div>
+      <div class="chat-input-row">
+        <input
+          class="chat-input" id="chatInput" type="text"
+          placeholder="What would you like to know?"
+          autocomplete="off" autocorrect="off"
+          autocapitalize="off" spellcheck="false"
+          maxlength="500" aria-label="Ask about Ajay"
+        />
+        <button class="chat-send" id="chatSend" onclick="sendMessage()" aria-label="Send">
+          <svg viewBox="0 0 24 24"><path d="M2 21L23 12 2 3v7l15 2-15 2v7z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="quick-tabs">
+      <button class="tab-btn" onclick="triggerTab('about', this)"><span class="tab-icon">👤</span> About</button>
+      <button class="tab-btn" onclick="triggerTab('projects', this)"><span class="tab-icon">🚀</span> Projects</button>
+      <button class="tab-btn" onclick="triggerTab('skills', this)"><span class="tab-icon">⚡</span> Skills</button>
+      <button class="tab-btn" onclick="triggerTab('certs', this)"><span class="tab-icon">🏅</span> Certs</button>
+      <button class="tab-btn" onclick="triggerTab('contact', this)"><span class="tab-icon">📬</span> Contact</button>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    Built by Somala Ajay &nbsp;·&nbsp; AI/ML Engineer &nbsp;·&nbsp; 2026
+  </footer>
+</main>
+
+<script>
+  // ── NODES ──
+  (function() {
+    const c = document.getElementById('nodesContainer');
+    if (!c) return;
+    for (let i = 0; i < 20; i++) {
+      const n = document.createElement('div');
+      n.className = 'node';
+      n.style.cssText = `left:${10+Math.random()*80}%;top:${10+Math.random()*80}%;--dur:${(2+Math.random()*3).toFixed(1)}s;--delay:${(Math.random()*2).toFixed(1)}s;--tx:${((Math.random()-.5)*12).toFixed(1)}px;--ty:${((Math.random()-.5)*12).toFixed(1)}px`;
+      c.appendChild(n);
+    }
+  })();
+</script>
+<script src="security.js"></script>
+<script src="blobs.js"></script>
+<script src="chat.js"></script>
+
+</body>
+</html>
